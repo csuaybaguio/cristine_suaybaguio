@@ -1,0 +1,8 @@
+As a student, I want AI to organize, summarize, and explain my notes automatically, 
+so that I can quickly understand key concepts, retain important information, and 
+study more efficiently without spending extra time rewriting or reviewing unstructured 
+content. Many students struggle with long, cluttered, or incomplete notes, which makes 
+it hard to remember and apply what they’ve learned. By incorporating AI into the Notes 
+app, the system can highlight important points, clarify difficult concepts, and even provide 
+examples, turning a simple note-taking app into an intelligent study assistant that enhances 
+comprehension and saves time.
